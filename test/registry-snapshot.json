@@ -1,0 +1,774 @@
+{
+ "npm:express": {
+  "first": 2010,
+  "authors": [
+   "TJ Holowaychuk"
+  ],
+  "maintainers": [
+   "Aaron Heckmann",
+   "Ciaran Jessup",
+   "Douglas Christopher Wilson",
+   "Guillermo Rauch",
+   "Jonathan Ong",
+   "Roman Shtylman",
+   "Young Jae Sim",
+   "wesleytodd",
+   "jonchurch",
+   "ctcpip",
+   "ulisesgascon",
+   "sheplu",
+   "TJ Holowaychuk"
+  ],
+  "url": "https://www.npmjs.com/package/express"
+ },
+ "npm:fastify": {
+  "first": 2016,
+  "authors": [
+   "Matteo Collina"
+  ],
+  "maintainers": [
+   "Tomas Della Vedova",
+   "Tommaso Allevi",
+   "Ethan Arrowood",
+   "Dustin Deus",
+   "Ayoub El Khattabi",
+   "Rafael Gonzaga",
+   "Trivikram Kamat",
+   "Luciano Mammino",
+   "Cemre Mengu",
+   "Evan Shortiss",
+   "Maksim Sinik",
+   "Manuel Spigolon",
+   "James Sumners",
+   "Denis Fäcke",
+   "Igor Savin",
+   "Vincent Le Goff",
+   "Luis Orbaiceta",
+   "Carlos Fuentes",
+   "Gürgün Dayıoğlu",
+   "Aras Abbasi",
+   "Frazer Smith",
+   "KaKa Ng",
+   "Jean Michelet",
+   "jsumners",
+   "delvedor",
+   "matteo.collina",
+   "eomm",
+   "climba03003",
+   "Antonio Tripodi"
+  ],
+  "url": "https://www.npmjs.com/package/fastify"
+ },
+ "npm:date-fns": {
+  "first": 2014,
+  "authors": [
+   "Sasha Koss"
+  ],
+  "maintainers": [
+   "Sasha Koss",
+   "Lesha Koss",
+   "kossnocorp"
+  ],
+  "url": "https://www.npmjs.com/package/date-fns"
+ },
+ "npm:zod": {
+  "first": 2020,
+  "authors": [
+   "Colin McDonnell",
+   "Colin McDonnell @vriad"
+  ],
+  "maintainers": [
+   "colinhacks",
+   "hypermask"
+  ],
+  "url": "https://www.npmjs.com/package/zod"
+ },
+ "npm:chalk": {
+  "first": 2013,
+  "authors": [
+   "Sindre Sorhus"
+  ],
+  "maintainers": [
+   "sindresorhus"
+  ],
+  "url": "https://www.npmjs.com/package/chalk"
+ },
+ "npm:commander": {
+  "first": 2011,
+  "authors": [
+   "TJ Holowaychuk"
+  ],
+  "maintainers": [
+   "shadowspawn",
+   "abetomo",
+   "tjholowaychuk"
+  ],
+  "url": "https://www.npmjs.com/package/commander"
+ },
+ "npm:axios": {
+  "first": 2014,
+  "authors": [
+   "Matt Zabriskie"
+  ],
+  "maintainers": [
+   "Jay",
+   "Matt Zabriskie",
+   "Dmitriy Mozgovoy",
+   "Nick Uraltsev",
+   "Emily Morehouse",
+   "Rubén Norte",
+   "Justin Beckwith",
+   "Martti Laine",
+   "Xianming Zhong",
+   "Shaan Majid",
+   "Remco Haszing",
+   "Willian Agostini",
+   "Rikki Gibson",
+   "jasonsaayman",
+   "mzabriskie"
+  ],
+  "url": "https://www.npmjs.com/package/axios"
+ },
+ "npm:lodash": {
+  "first": 2012,
+  "authors": [
+   "John-David Dalton"
+  ],
+  "maintainers": [
+   "John-David Dalton",
+   "Mathias Bynens",
+   "jdalton",
+   "mathias",
+   "bnjmnt4n"
+  ],
+  "url": "https://www.npmjs.com/package/lodash"
+ },
+ "npm:dayjs": {
+  "first": 2018,
+  "authors": [
+   "iamkun"
+  ],
+  "maintainers": [
+   "iamkun"
+  ],
+  "url": "https://www.npmjs.com/package/dayjs"
+ },
+ "npm:koa": {
+  "first": 2013,
+  "authors": [],
+  "maintainers": [
+   "小菜",
+   "Aaron Heckmann",
+   "Adam L",
+   "Adam Lau",
+   "Aesop Wolf",
+   "AlexeyKhristov",
+   "Alexsey",
+   "Amit Portnoy",
+   "Anton Harniakou",
+   "Arjun",
+   "Asiel Leal",
+   "Avindra Goolcharan",
+   "Bartol Karuza",
+   "Ben Reinhart",
+   "Bernie Stern",
+   "Bryan Bess",
+   "C.T. Lin",
+   "Chiahao Lin",
+   "Chris Tarquini",
+   "Christoffer Hallas",
+   "Clark Du",
+   "Darren Cauthon",
+   "Debjeet Biswas",
+   "Dmitry Mazuro",
+   "Douglas Christopher Wilson",
+   "Eivind Fjeldstad",
+   "Equim",
+   "Fangdun Cai",
+   "Felix Becker",
+   "Filip Skokan",
+   "Francisco Presencia",
+   "Gao Sheng",
+   "George Chung",
+   "Gilles De Mey",
+   "Grand",
+   "Guilherme Pacheco",
+   "HanHor Wu",
+   "Hartley Melamed",
+   "Hrvoje Šimić",
+   "Hugh Kennedy",
+   "Ian Storm Taylor",
+   "Ilkka Oksanen",
+   "Ivan Kleshnin",
+   "Ivan Lyons",
+   "Jacob Bass",
+   "JamesWang",
+   "Jan Buschtöns",
+   "Jan Carlo Viray",
+   "Jason Macgowan",
+   "Jed Schmidt",
+   "Jeff Moore",
+   "Jesus Rodriguez",
+   "Jesús Rodríguez Rodríguez",
+   "Jingwei \"John\" Liu",
+   "Johan Bergström",
+   "Jonas Zhang",
+   "Jonathan Ong",
+   "Joseph Lin",
+   "Julian Gruber",
+   "Kareem Kwong",
+   "Karl Böhlmark",
+   "Kenneth Ormandy",
+   "Kim Joar Bekkelund",
+   "Kwyn Alice Meagher",
+   "Kyle Suss",
+   "Lee Bousfield",
+   "Louis DeScioli",
+   "Luke Bousfield",
+   "Malcolm",
+   "Marceli.no",
+   "Mars Wong",
+   "Martin Iwanowski",
+   "Martin fl0w Iwanowski",
+   "Matheus Azzi",
+   "Mathieu Gallé-Tessonneau",
+   "Matthew Chase Whittemore",
+   "Matthew King",
+   "Matthew Mueller",
+   "Mengdi Gao",
+   "Michaël Zasso",
+   "Michał Gołębiowski-Owczarek",
+   "Nathan Rajlich",
+   "New Now Nohow",
+   "Nick McCurdy",
+   "Nicolae Vartolomei",
+   "PatrickJS",
+   "Paul Anderson",
+   "Pedro Pablo Aste Kompen",
+   "Peeyush Kushwaha",
+   "Phillip Alexander",
+   "PlasmaPower",
+   "Prayag Verma",
+   "Qiming zhao",
+   "Remek Ambroziak",
+   "Riceball LEE",
+   "Richard Marmorstein",
+   "Rico Sta. Cruz",
+   "Robert Sköld",
+   "Robin Pokorný",
+   "Ruben Bridgewater",
+   "Rui Marinho",
+   "Ryunosuke SATO",
+   "Saad Quadri",
+   "Santiago Sotomayor",
+   "Sergei Osipov",
+   "Shaun Warman",
+   "Shawn Cheung",
+   "Shawn Sit",
+   "Slobodan Stojanovic",
+   "Sonny Piers",
+   "Sterling Williams",
+   "Stéphane Bisinger",
+   "TJ Holowaychuk",
+   "Taehwan, No",
+   "Tejas Manohar",
+   "Teoman Soygul",
+   "Thiago Lagden",
+   "Tiago Ribeiro",
+   "Tim Schaub",
+   "Todor Stoychev",
+   "Tomas Ruud",
+   "Travis Jeffery",
+   "Usman Hussain",
+   "Veselin Todorov",
+   "Wang Dàpéng",
+   "Xavier Damman",
+   "Xiang Gao",
+   "Yanick Rochon",
+   "Yazhong Liu",
+   "Yiyu He",
+   "Yoshua Wuyts",
+   "Yu Qi",
+   "Zack Tanner",
+   "alsotang",
+   "bananaappletw",
+   "bhanuc",
+   "blaz",
+   "broucz",
+   "d3v",
+   "dead-horse",
+   "dead_horse",
+   "designgrill",
+   "fengmk2",
+   "frank",
+   "fundon",
+   "gyson",
+   "haoxin",
+   "iamchenxin",
+   "initial-wu",
+   "jeromew",
+   "joehecn",
+   "jongleberry",
+   "llambda",
+   "mako-taco",
+   "mdemo",
+   "nicoder",
+   "nswbmw",
+   "pana",
+   "qingming",
+   "song",
+   "superchink",
+   "tmilewski",
+   "yoshuawuyts",
+   "yosssi",
+   "zensh",
+   "ziyunfei",
+   "石发磊",
+   "niftylettuce",
+   "titanism",
+   "3imed-jaberi",
+   "ljharb",
+   "yowainwright",
+   "coderhaoxin",
+   "tjholowaychuk"
+  ],
+  "url": "https://www.npmjs.com/package/koa"
+ },
+ "npm:mocha": {
+  "first": 2011,
+  "authors": [
+   "Mark Wiemer",
+   "TJ Holowaychuk"
+  ],
+  "maintainers": [
+   "github-actions[bot]",
+   "joshuakgoldberg",
+   "mark-wiemer",
+   "tjholowaychuk"
+  ],
+  "url": "https://www.npmjs.com/package/mocha"
+ },
+ "npm:nanoid": {
+  "first": 2017,
+  "authors": [
+   "Andrey Sitnik"
+  ],
+  "maintainers": [
+   "ai"
+  ],
+  "url": "https://www.npmjs.com/package/nanoid"
+ },
+ "npm:uuid": {
+  "first": 2011,
+  "authors": [
+   "Nikhil Marathe"
+  ],
+  "maintainers": [
+   "Robert Kieffer",
+   "Christoph Tavan",
+   "AJ ONeal",
+   "Vincent Voyer",
+   "Roman Shtylman",
+   "Patrick McCarren",
+   "broofa",
+   "ctavan"
+  ],
+  "url": "https://www.npmjs.com/package/uuid"
+ },
+ "npm:debug": {
+  "first": 2011,
+  "authors": [
+   "Josh Junon",
+   "TJ Holowaychuk"
+  ],
+  "maintainers": [
+   "TJ Holowaychuk",
+   "Nathan Rajlich",
+   "Andrew Rhyne",
+   "qix",
+   "tootallnate",
+   "tjholowaychuk"
+  ],
+  "url": "https://www.npmjs.com/package/debug"
+ },
+ "npm:yargs": {
+  "first": 2013,
+  "authors": [
+   "Alex Ford"
+  ],
+  "maintainers": [
+   "Yargs Contributors",
+   "bcoe",
+   "shadowspawn",
+   "chevex"
+  ],
+  "url": "https://www.npmjs.com/package/yargs"
+ },
+ "npm:socket.io": {
+  "first": 2010,
+  "authors": [
+   "LearnBoost"
+  ],
+  "maintainers": [
+   "Guillermo Rauch",
+   "Arnout Kazemier",
+   "Vladimir Dronnikov",
+   "Einar Otto Stangvik",
+   "rauchg",
+   "darrachequesne"
+  ],
+  "url": "https://www.npmjs.com/package/socket.io"
+ },
+ "pypi:requests": {
+  "first": 2011,
+  "authors": [
+   "Kenneth Reitz"
+  ],
+  "maintainers": [
+   "Ian Stapleton Cordasco",
+   "Nate Prewitt"
+  ],
+  "url": "https://pypi.org/project/requests/"
+ },
+ "pypi:fastapi": {
+  "first": 2018,
+  "authors": [
+   "Sebastián Ramírez"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/fastapi/"
+ },
+ "pypi:httpx": {
+  "first": 2019,
+  "authors": [
+   "Tom Christie"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/httpx/"
+ },
+ "pypi:rich": {
+  "first": 2019,
+  "authors": [
+   "Will McGugan"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/rich/"
+ },
+ "pypi:black": {
+  "first": 2018,
+  "authors": [
+   "Łukasz Langa"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/black/"
+ },
+ "pypi:click": {
+  "first": 2014,
+  "authors": [],
+  "maintainers": [
+   "Pallets"
+  ],
+  "url": "https://pypi.org/project/click/"
+ },
+ "pypi:typer": {
+  "first": 2019,
+  "authors": [
+   "Sebastián Ramírez"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/typer/"
+ },
+ "pypi:pydantic": {
+  "first": 2017,
+  "authors": [
+   "Samuel Colvin",
+   "Eric Jolibois",
+   "Hasan Ramezani",
+   "Adrian Garcia Badaracco",
+   "Terrence Dorsey",
+   "David Montague",
+   "Serge Matveenko",
+   "Marcelo Trylesinski",
+   "Sydney Runkle",
+   "David Hewitt",
+   "Alex Hall",
+   "Victorien Plot"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/pydantic/"
+ },
+ "pypi:celery": {
+  "first": 2009,
+  "authors": [
+   "Ask Solem"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/celery/"
+ },
+ "pypi:marshmallow": {
+  "first": 2013,
+  "authors": [
+   "Steven Loria"
+  ],
+  "maintainers": [
+   "Steven Loria",
+   "Jérôme Lafréchoux",
+   "Jared Deckard"
+  ],
+  "url": "https://pypi.org/project/marshmallow/"
+ },
+ "pypi:attrs": {
+  "first": 2015,
+  "authors": [
+   "Hynek Schlawack"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/attrs/"
+ },
+ "pypi:tqdm": {
+  "first": 2013,
+  "authors": [],
+  "maintainers": [
+   "tqdm developers"
+  ],
+  "url": "https://pypi.org/project/tqdm/"
+ },
+ "pypi:arrow": {
+  "first": 2012,
+  "authors": [
+   "Chris Smith"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/arrow/"
+ },
+ "pypi:pendulum": {
+  "first": 2016,
+  "authors": [
+   "Sébastien Eustace"
+  ],
+  "maintainers": [],
+  "url": "https://pypi.org/project/pendulum/"
+ },
+ "doi:10.1038/nature14539": {
+  "authors": [
+   "Yann LeCun",
+   "Yoshua Bengio",
+   "Geoffrey Hinton"
+  ],
+  "year": 2015,
+  "url": "https://doi.org/10.1038/nature14539",
+  "title": "Deep learning"
+ },
+ "doi:10.1038/nature16961": {
+  "authors": [
+   "David Silver",
+   "Aja Huang",
+   "Chris J. Maddison",
+   "Arthur Guez",
+   "Laurent Sifre",
+   "George van den Driessche",
+   "Julian Schrittwieser",
+   "Ioannis Antonoglou",
+   "Veda Panneershelvam",
+   "Marc Lanctot",
+   "Sander Dieleman",
+   "Dominik Grewe",
+   "John Nham",
+   "Nal Kalchbrenner",
+   "Ilya Sutskever",
+   "Timothy Lillicrap",
+   "Madeleine Leach",
+   "Koray Kavukcuoglu",
+   "Thore Graepel",
+   "Demis Hassabis"
+  ],
+  "year": 2016,
+  "url": "https://doi.org/10.1038/nature16961",
+  "title": "Mastering the game of Go with deep neural networks and tree search"
+ },
+ "doi:10.1145/1327452.1327492": {
+  "authors": [
+   "Jeffrey Dean",
+   "Sanjay Ghemawat"
+  ],
+  "year": 2008,
+  "url": "https://doi.org/10.1145/1327452.1327492",
+  "title": "MapReduce"
+ },
+ "doi:10.1145/359545.359563": {
+  "authors": [
+   "Leslie Lamport"
+  ],
+  "year": 1978,
+  "url": "https://doi.org/10.1145/359545.359563",
+  "title": "Time, clocks, and the ordering of events in a distributed system"
+ },
+ "doi:10.1109/5.771073": {
+  "authors": [
+   "N. Paskin"
+  ],
+  "year": 1999,
+  "url": "https://doi.org/10.1109/5.771073",
+  "title": "Toward unique identifiers"
+ },
+ "doi:10.1038/s41586-020-2649-2": {
+  "authors": [
+   "Charles R. Harris",
+   "K. Jarrod Millman",
+   "Stéfan J. van der Walt",
+   "Ralf Gommers",
+   "Pauli Virtanen",
+   "David Cournapeau",
+   "Eric Wieser",
+   "Julian Taylor",
+   "Sebastian Berg",
+   "Nathaniel J. Smith",
+   "Robert Kern",
+   "Matti Picus",
+   "Stephan Hoyer",
+   "Marten H. van Kerkwijk",
+   "Matthew Brett",
+   "Allan Haldane",
+   "Jaime Fernández del Río",
+   "Mark Wiebe",
+   "Pearu Peterson",
+   "Pierre Gérard-Marchant",
+   "Kevin Sheppard",
+   "Tyler Reddy",
+   "Warren Weckesser",
+   "Hameer Abbasi",
+   "Christoph Gohlke",
+   "Travis E. Oliphant"
+  ],
+  "year": 2020,
+  "url": "https://doi.org/10.1038/s41586-020-2649-2",
+  "title": "Array programming with NumPy"
+ },
+ "doi:10.1038/s41592-019-0686-2": {
+  "authors": [
+   "Pauli Virtanen",
+   "Ralf Gommers",
+   "Travis E. Oliphant",
+   "Matt Haberland",
+   "Tyler Reddy",
+   "David Cournapeau",
+   "Evgeni Burovski",
+   "Pearu Peterson",
+   "Warren Weckesser",
+   "Jonathan Bright",
+   "Stéfan J. van der Walt",
+   "Matthew Brett",
+   "Joshua Wilson",
+   "K. Jarrod Millman",
+   "Nikolay Mayorov",
+   "Andrew R. J. Nelson",
+   "Eric Jones",
+   "Robert Kern",
+   "Eric Larson",
+   "C J Carey",
+   "İlhan Polat",
+   "Yu Feng",
+   "Eric W. Moore",
+   "Jake VanderPlas",
+   "Denis Laxalde",
+   "Josef Perktold",
+   "Robert Cimrman",
+   "Ian Henriksen",
+   "E. A. Quintero",
+   "Charles R. Harris",
+   "Anne M. Archibald",
+   "Antônio H. Ribeiro",
+   "Fabian Pedregosa",
+   "Paul van Mulbregt",
+   "Aditya Vijaykumar",
+   "Alessandro Pietro Bardelli",
+   "Alex Rothberg",
+   "Andreas Hilboll",
+   "Andreas Kloeckner",
+   "Anthony Scopatz",
+   "Antony Lee",
+   "Ariel Rokem",
+   "C. Nathan Woods",
+   "Chad Fulton",
+   "Charles Masson",
+   "Christian Häggström",
+   "Clark Fitzgerald",
+   "David A. Nicholson",
+   "David R. Hagen",
+   "Dmitrii V. Pasechnik",
+   "Emanuele Olivetti",
+   "Eric Martin",
+   "Eric Wieser",
+   "Fabrice Silva",
+   "Felix Lenders",
+   "Florian Wilhelm",
+   "G. Young",
+   "Gavin A. Price",
+   "Gert-Ludwig Ingold",
+   "Gregory E. Allen",
+   "Gregory R. Lee",
+   "Hervé Audren",
+   "Irvin Probst",
+   "Jörg P. Dietrich",
+   "Jacob Silterra",
+   "James T Webber",
+   "Janko Slavič",
+   "Joel Nothman",
+   "Johannes Buchner",
+   "Johannes Kulick",
+   "Johannes L. Schönberger",
+   "José Vinícius de Miranda Cardoso",
+   "Joscha Reimer",
+   "Joseph Harrington",
+   "Juan Luis Cano Rodríguez",
+   "Juan Nunez-Iglesias",
+   "Justin Kuczynski",
+   "Kevin Tritz",
+   "Martin Thoma",
+   "Matthew Newville",
+   "Matthias Kümmerer",
+   "Maximilian Bolingbroke",
+   "Michael Tartre",
+   "Mikhail Pak",
+   "Nathaniel J. Smith",
+   "Nikolai Nowaczyk",
+   "Nikolay Shebanov",
+   "Oleksandr Pavlyk",
+   "Per A. Brodtkorb",
+   "Perry Lee",
+   "Robert T. McGibbon",
+   "Roman Feldbauer",
+   "Sam Lewis",
+   "Sam Tygier",
+   "Scott Sievert",
+   "Sebastiano Vigna",
+   "Stefan Peterson",
+   "Surhud More",
+   "Tadeusz Pudlik",
+   "Takuya Oshima",
+   "Thomas J. Pingel",
+   "Thomas P. Robitaille",
+   "Thomas Spura",
+   "Thouis R. Jones",
+   "Tim Cera",
+   "Tim Leslie",
+   "Tiziano Zito",
+   "Tom Krauss",
+   "Utkarsh Upadhyay",
+   "Yaroslav O. Halchenko",
+   "Yoshiki Vázquez-Baeza"
+  ],
+  "year": 2020,
+  "url": "https://doi.org/10.1038/s41592-019-0686-2",
+  "title": "SciPy 1.0"
+ },
+ "doi:10.1145/2939672.2939785": {
+  "authors": [
+   "Tianqi Chen",
+   "Carlos Guestrin"
+  ],
+  "year": 2016,
+  "url": "https://doi.org/10.1145/2939672.2939785",
+  "title": "XGBoost"
+ }
+}

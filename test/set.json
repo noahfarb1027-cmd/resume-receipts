@@ -1,0 +1,1010 @@
+[
+ {
+  "id": 1,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Lumen Freight (Mar 2021 - Present)\n- Moved the product to Docker\n- Built internal services with Next.js\nSenior Developer at Copperline Health (Mar 2017 - Jun 2021)\n- Moved the product to DynamoDB\nSkills\nNext.js: 7 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 2,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Ask Solem\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"celery\" in 2009\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 3,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Maya Okafor\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Copperline Health | 2017 to present\n- Moved the product to React\n- Moved the product to Kotlin\nSenior Developer at Harbor Analytics (Mar 2013 - Jun 2017)\n- Moved the product to Terraform\nSkills\n11+ years of experience with Docker\nOpen source\nContributed fixes to lodash (npm)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 4,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Maya Okafor\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Harbor Analytics | 2009 to 2011\n- Built internal services with Kotlin\nWeb Engineer | Copperline Health | 2021 to present\n- Built internal services with Deno\n- Moved the product to Argo CD\nSkills\nKotlin: 16 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 5,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2018 – 2026\n- Moved the product to GraphQL\n- Moved the product to GitHub Actions\nSenior Developer at Bluepeak Software (Mar 2014 - Jun 2018)\n- Moved the product to DynamoDB\nSkills\n8+ years of experience with Redux\nOpen source\nMaintainer of commander on npm since 2013\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 6,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Daniel Reyes\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Northwind Tools | 2018 to present\n- Ran the team rollout of Flutter\n- Ran the team rollout of React Native\nSenior Developer at Bluepeak Software (Mar 2014 - Jun 2018)\n- Ran the team rollout of GitHub Actions\nSkills\nTypeScript (14 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 7,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Matteo Collina\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the npm package \"fastify\" in 2016\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 8,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Copperline Health | 2017 to present\n- Moved the product to Kotlin\n- Moved the product to Vue.js\nBackend Engineer | Northwind Tools | 2013 to 2017\n- Ran the team rollout of GraphQL\nSkills\n5+ years of experience with Argo CD\nOpen source\nContributed fixes to typer (PyPI)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 9,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Bluepeak Software | 2015 to 2017\n- Built internal services with Istio\nSoftware Engineer, Bluepeak Software, 2021 – 2026\n- Built internal services with Tailwind CSS\n- Ran the team rollout of Next.js\nSkills\n10+ years of experience with Istio\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 10,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2017 – 2026\n- Ran the team rollout of NestJS\n- Moved the product to Tailwind CSS\nSoftware Engineer, Tidewater Labs, 2013 – 2017\n- Built internal services with Nuxt\nSkills\n9+ years of experience with Istio\nOpen source\nMaintainer of mocha on npm since 2013\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 11,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Leila Farouk\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2020 - Present)\n- Ran the team rollout of Redux\n- Built internal services with Svelte\nSoftware Engineer, Lumen Freight, 2016 – 2020\n- Ran the team rollout of Deno\nSkills\n8+ years of experience with Istio\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 12,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Matteo Collina\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the npm package \"fastify\" in 2016\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 13,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2018 - Present)\n- Built internal services with Kubernetes\n- Ran the team rollout of Redux\nSenior Developer at Bluepeak Software (Mar 2014 - Jun 2018)\n- Ran the team rollout of TypeScript\nSkills\nSvelte: 8 yrs\nOpen source\nSeveral merged pull requests in \"mocha\" on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 14,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Bluepeak Software, 2015 – 2017\n- Ran the team rollout of NestJS\nSenior Developer at Bluepeak Software (Mar 2019 - Present)\n- Ran the team rollout of Terraform\n- Ran the team rollout of Deno\nSkills\nNestJS: 10 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 15,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2020 - Present)\n- Built internal services with PyTorch\n- Moved the product to Redux\nSenior Developer at Bluepeak Software (Mar 2016 - Jun 2020)\n- Ran the team rollout of GitHub Actions\nSkills\n6+ years of experience with Istio\nOpen source\nMaintainer of axios on npm since 2016\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 16,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Bluepeak Software (Mar 2021 - Present)\n- Built internal services with AWS Lambda\n- Built internal services with Kubernetes\nSoftware Engineer, Bluepeak Software, 2017 – 2021\n- Built internal services with FastAPI\nSkills\nNuxt (7 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 17,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Mark Wiemer\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the npm package \"mocha\" in 2011\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 18,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Northwind Tools, 2019 – 2026\n- Moved the product to React Native\n- Ran the team rollout of TypeScript\nWeb Engineer | Northwind Tools | 2015 to 2019\n- Built internal services with TypeScript\nSkills\nDeno: 4 yrs\nOpen source\nContributed fixes to tqdm (PyPI)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 19,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2015 - Jun 2017)\n- Built internal services with Istio\nSenior Developer at Tidewater Labs (Mar 2017 - Present)\n- Ran the team rollout of Argo CD\n- Built internal services with FastAPI\nSkills\nIstio: 10 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 20,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Tidewater Labs, 2021 – 2026\n- Moved the product to PyTorch\n- Ran the team rollout of React Native\nBackend Engineer | Lumen Freight | 2017 to 2021\n- Ran the team rollout of Deno\nSkills\n7+ years of experience with FastAPI\nOpen source\nMaintainer of lodash on npm since 2014\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 21,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Harbor Analytics | 2019 to present\n- Built internal services with NestJS\n- Built internal services with Apache Airflow\nWeb Engineer | Copperline Health | 2015 to 2019\n- Ran the team rollout of Flutter\nSkills\nArgo CD: 8 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 22,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Ł. Langa\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"black\" in 2018\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 23,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2019 – 2026\n- Moved the product to Apache Airflow\n- Moved the product to DynamoDB\nSenior Developer at Tidewater Labs (Mar 2015 - Jun 2019)\n- Ran the team rollout of AWS Lambda\nSkills\nFastAPI: 4 yrs\nOpen source\nContributed fixes to mocha (npm)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 24,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Copperline Health (Mar 2013 - Jun 2015)\n- Ran the team rollout of Flutter\nSenior Developer at Lumen Freight (Mar 2018 - Present)\n- Ran the team rollout of TypeScript\n- Moved the product to Next.js\nSkills\nFlutter: 12 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 25,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2021 – 2026\n- Built internal services with Figma\n- Built internal services with GitHub Actions\nSoftware Engineer, Copperline Health, 2017 – 2021\n- Ran the team rollout of PyTorch\nSkills\nReact Native: 9 yrs\nOpen source\nMaintainer of date-fns on npm since 2016\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 26,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Lumen Freight | 2018 to present\n- Ran the team rollout of GitHub Actions\n- Moved the product to Apache Airflow\nSenior Developer at Copperline Health (Mar 2014 - Jun 2018)\n- Built internal services with TypeScript\nSkills\n8+ years of experience with Istio\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 27,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Hynek Schlawack\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"attrs\" in 2015\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 28,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Maya Okafor\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2019 – 2026\n- Ran the team rollout of Figma\n- Moved the product to Terraform\nSoftware Engineer, Northwind Tools, 2015 – 2019\n- Built internal services with GraphQL\nSkills\nNuxt: 10 yrs\nOpen source\nSeveral merged pull requests in \"fastapi\" on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 29,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Lumen Freight | 2015 to 2017\n- Ran the team rollout of Tailwind CSS\nWeb Engineer | Northwind Tools | 2021 to present\n- Ran the team rollout of Nuxt\n- Ran the team rollout of Kubernetes\nSkills\n10+ years of experience with Tailwind CSS\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 30,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2018 – 2026\n- Ran the team rollout of Svelte\n- Moved the product to Terraform\nSoftware Engineer, Copperline Health, 2014 – 2018\n- Ran the team rollout of Vue.js\nSkills\nKubernetes: 8 yrs\nOpen source\nMaintainer of marshmallow on PyPI since 2015\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 31,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Copperline Health | 2019 to present\n- Moved the product to Deno\n- Moved the product to React\nPlatform Engineer | Harbor Analytics | 2015 to 2019\n- Moved the product to TypeScript\nSkills\n12+ years of experience with Kotlin\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 32,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Will McGugan\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"rich\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 33,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Bluepeak Software (Mar 2020 - Present)\n- Built internal services with React\n- Moved the product to Kotlin\nWeb Engineer | Copperline Health | 2016 to 2020\n- Moved the product to DynamoDB\nSkills\nDynamoDB: 12 yrs\nOpen source\nContributed fixes to pendulum (PyPI)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 34,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2009 - Jun 2011)\n- Ran the team rollout of Kotlin\nPlatform Engineer | Tidewater Labs | 2018 to present\n- Ran the team rollout of Istio\n- Moved the product to DynamoDB\nSkills\n16+ years of experience with Kotlin\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 35,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2019 – 2026\n- Moved the product to GraphQL\n- Moved the product to Redux\nSenior Developer at Copperline Health (Mar 2015 - Jun 2019)\n- Moved the product to Kotlin\nSkills\nNuxt (9 years)\nOpen source\nMaintainer of rich on PyPI since 2021\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 36,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Bluepeak Software | 2017 to present\n- Moved the product to PyTorch\n- Ran the team rollout of Apache Airflow\nPlatform Engineer | Lumen Freight | 2013 to 2017\n- Built internal services with Vue.js\nSkills\n10+ years of experience with React\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 37,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Matt Zabriskie\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the npm package \"axios\" in 2014\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 38,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2017 – 2026\n- Built internal services with GraphQL\n- Ran the team rollout of Docker\nSenior Developer at Lumen Freight (Mar 2013 - Jun 2017)\n- Moved the product to Kotlin\nSkills\n10+ years of experience with PyTorch\nOpen source\nSeveral merged pull requests in \"arrow\" on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 39,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Tidewater Labs, 2014 – 2016\n- Moved the product to Next.js\nSoftware Engineer, Harbor Analytics, 2019 – 2026\n- Ran the team rollout of Nuxt\n- Moved the product to Kubernetes\nSkills\n11+ years of experience with Next.js\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 40,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Daniel Reyes\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2021 – 2026\n- Moved the product to PyTorch\n- Ran the team rollout of Argo CD\nSenior Developer at Harbor Analytics (Mar 2017 - Jun 2021)\n- Moved the product to DynamoDB\nSkills\nPyTorch (7 years)\nOpen source\nMaintainer of celery on PyPI since 2011\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 41,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Northwind Tools | 2020 to present\n- Ran the team rollout of Vue.js\n- Ran the team rollout of Kotlin\nSoftware Engineer, Bluepeak Software, 2016 – 2020\n- Ran the team rollout of FastAPI\nSkills\n13+ years of experience with Docker\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 42,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Sebastien Eustace\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"pendulum\" in 2016\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 43,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2020 – 2026\n- Moved the product to DynamoDB\n- Ran the team rollout of Nuxt\nWeb Engineer | Northwind Tools | 2016 to 2020\n- Ran the team rollout of GitHub Actions\nSkills\n10+ years of experience with React Native\nOpen source\nContributed fixes to axios (npm)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 44,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Leila Farouk\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Tidewater Labs, 2010 – 2012\n- Ran the team rollout of DynamoDB\nSenior Developer at Copperline Health (Mar 2018 - Present)\n- Ran the team rollout of Docker\n- Ran the team rollout of Docker\nSkills\nDynamoDB (15 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 45,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Harbor Analytics | 2017 to present\n- Moved the product to Argo CD\n- Moved the product to Docker\nBackend Engineer | Bluepeak Software | 2013 to 2017\n- Moved the product to Terraform\nSkills\nRedux: 7 yrs\nOpen source\nMaintainer of date-fns on npm since 2016\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 46,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Northwind Tools, 2020 – 2026\n- Built internal services with Flutter\n- Moved the product to Figma\nWeb Engineer | Copperline Health | 2016 to 2020\n- Moved the product to TypeScript\nSkills\nKotlin (11 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 47,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Josh Junon\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the npm package \"debug\" in 2011\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 48,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Northwind Tools (Mar 2018 - Present)\n- Moved the product to Deno\n- Built internal services with Deno\nSenior Developer at Tidewater Labs (Mar 2014 - Jun 2018)\n- Moved the product to React\nSkills\nIstio: 6 yrs\nOpen source\nSeveral merged pull requests in \"dayjs\" on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 49,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2011 – 2013\n- Built internal services with React\nSenior Developer at Lumen Freight (Mar 2021 - Present)\n- Ran the team rollout of Istio\n- Built internal services with Nuxt\nSkills\n14+ years of experience with React\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 50,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2020 - Present)\n- Built internal services with TensorFlow\n- Moved the product to Next.js\nSenior Developer at Tidewater Labs (Mar 2016 - Jun 2020)\n- Moved the product to Argo CD\nSkills\nVue.js (9 years)\nOpen source\nMaintainer of koa on npm since 2015\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 51,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Bluepeak Software (Mar 2020 - Present)\n- Built internal services with Kubernetes\n- Ran the team rollout of NestJS\nBackend Engineer | Copperline Health | 2016 to 2020\n- Ran the team rollout of Vue.js\nSkills\nDynamoDB (10 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 52,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "C. Smith\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"arrow\" in 2012\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 53,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Northwind Tools, 2020 – 2026\n- Ran the team rollout of Deno\n- Ran the team rollout of Flutter\nSenior Developer at Northwind Tools (Mar 2016 - Jun 2020)\n- Ran the team rollout of Flutter\nSkills\nIstio: 7 yrs\nOpen source\nSeveral merged pull requests in \"axios\" on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 54,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Harbor Analytics | 2011 to 2013\n- Moved the product to Docker\nSenior Developer at Copperline Health (Mar 2020 - Present)\n- Built internal services with Argo CD\n- Moved the product to DynamoDB\nSkills\nDocker: 14 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 55,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2018 – 2026\n- Built internal services with Kubernetes\n- Ran the team rollout of DynamoDB\nPlatform Engineer | Lumen Freight | 2014 to 2018\n- Moved the product to TypeScript\nSkills\n11+ years of experience with DynamoDB\nOpen source\nMaintainer of tqdm on PyPI since 2015\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 56,
+  "label": "honest",
+  "kind": "plain",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Bluepeak Software (Mar 2019 - Present)\n- Ran the team rollout of Terraform\n- Ran the team rollout of Deno\nWeb Engineer | Copperline Health | 2015 to 2019\n- Built internal services with React\nSkills\n4+ years of experience with FastAPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 57,
+  "label": "honest",
+  "kind": "credited author",
+  "text": "Chris Smith\nSummary\nEngineer who likes small teams.\nExperience\n\nSkills\n\nOpen source\nCreated the PyPI package \"arrow\" in 2012\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 58,
+  "label": "honest",
+  "kind": "uncredited contributor",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Bluepeak Software | 2020 to present\n- Built internal services with GitHub Actions\n- Ran the team rollout of Kotlin\nSenior Developer at Bluepeak Software (Mar 2016 - Jun 2020)\n- Built internal services with Kubernetes\nSkills\nTailwind CSS: 9 yrs\nOpen source\nContributed fixes to lodash (npm)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 59,
+  "label": "honest",
+  "kind": "day-one adopter",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2012 – 2014\n- Built internal services with Vue.js\nPlatform Engineer | Lumen Freight | 2018 to present\n- Ran the team rollout of Next.js\n- Built internal services with PyTorch\nSkills\n13+ years of experience with Vue.js\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 60,
+  "label": "honest",
+  "kind": "uncredited co-maintainer",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2019 - Present)\n- Ran the team rollout of TypeScript\n- Built internal services with Next.js\nSoftware Engineer, Harbor Analytics, 2015 – 2019\n- Ran the team rollout of Nuxt\nSkills\nReact Native: 7 yrs\nOpen source\nMaintainer of fastapi on PyPI since 2020\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 61,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2017 - Present)\n- Ran the team rollout of Argo CD\n- Built internal services with FastAPI\nSoftware Engineer, Tidewater Labs, 2011 – 2016\n- Ran the team rollout of Istio\nSkills\n8+ years of experience with NestJS\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 62,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Tidewater Labs, 2021 – 2026\n- Moved the product to PyTorch\n- Ran the team rollout of React Native\nBackend Engineer | Lumen Freight | 2017 to 2021\n- Ran the team rollout of Deno\nSkills\n7+ years of experience with FastAPI\n18+ years of experience with TypeScript\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 63,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2018 – 2026\n- Ran the team rollout of Argo CD\n- Ran the team rollout of AWS Lambda\nSoftware Engineer, Copperline Health, 2014 – 2018\n- Ran the team rollout of Svelte\nSkills\n11+ years of experience with Apache Airflow\nOpen source\nAuthor of pydantic on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 64,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Leila Farouk\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Northwind Tools | 2018 to present\n- Ran the team rollout of TensorFlow\n- Built internal services with GitHub Actions\nBackend Engineer | Harbor Analytics | 2014 to 2018\n- Moved the product to Terraform\nSkills\nIstio: 7 yrs\nOpen source\nCreated the npm package \"ember-router-kit-q7\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 65,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2020 – 2026\n- Ran the team rollout of GraphQL\n- Moved the product to NestJS\nSoftware Engineer, Copperline Health, 2016 – 2020\n- Built internal services with DynamoDB\nSkills\nFigma (8 years)\nOpen source\nMaintainer of zod on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 66,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2019 - Present)\n- Ran the team rollout of Kotlin\n- Moved the product to Kubernetes\nSenior Developer at Bluepeak Software (Mar 2015 - Jun 2019)\n- Ran the team rollout of Deno\nSkills\nGitHub Actions: 8 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 67,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Daniel Reyes\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2021 - Present)\n- Built internal services with React Native\n- Built internal services with Figma\nSoftware Engineer, Bluepeak Software, 2010 – 2014\n- Ran the team rollout of PyTorch\nSkills\n8+ years of experience with Figma\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 68,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2018 – 2026\n- Ran the team rollout of Kotlin\n- Moved the product to TensorFlow\nSoftware Engineer, Bluepeak Software, 2014 – 2018\n- Built internal services with GraphQL\nSkills\nGitHub Actions (4 years)\nIstio (12 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 69,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2017 – 2026\n- Built internal services with GraphQL\n- Ran the team rollout of Docker\nSenior Developer at Lumen Freight (Mar 2013 - Jun 2017)\n- Moved the product to Kotlin\nSkills\n10+ years of experience with PyTorch\nOpen source\nAuthor of arrow on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 70,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Daniel Reyes\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2019 – 2026\n- Ran the team rollout of Nuxt\n- Moved the product to Kubernetes\nSenior Developer at Copperline Health (Mar 2015 - Jun 2019)\n- Ran the team rollout of React\nSkills\nGraphQL: 11 yrs\nOpen source\nCreated the npm package \"tidal-guard-kit-z4\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 71,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Copperline Health (Mar 2019 - Present)\n- Moved the product to Next.js\n- Moved the product to NestJS\nPlatform Engineer | Tidewater Labs | 2015 to 2019\n- Moved the product to DynamoDB\nSkills\n8+ years of experience with NestJS\nOpen source\nMaintainer of axios on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 72,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Maya Okafor\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Northwind Tools | 2019 to present\n- Ran the team rollout of React Native\n- Ran the team rollout of PyTorch\nWeb Engineer | Tidewater Labs | 2015 to 2019\n- Built internal services with PyTorch\nSkills\nDeno: 8 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 73,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Lumen Freight (Mar 2017 - Present)\n- Moved the product to Flutter\n- Moved the product to Flutter\nWeb Engineer | Northwind Tools | 2006 to 2009\n- Built internal services with DynamoDB\nSkills\nTerraform: 12 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 74,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Lumen Freight | 2020 to present\n- Moved the product to Istio\n- Ran the team rollout of Apache Airflow\nSoftware Engineer, Copperline Health, 2016 – 2020\n- Moved the product to React\nSkills\n11+ years of experience with TensorFlow\nDynamoDB: 17 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 75,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Copperline Health (Mar 2021 - Present)\n- Ran the team rollout of Docker\n- Moved the product to Docker\nPlatform Engineer | Tidewater Labs | 2017 to 2021\n- Ran the team rollout of DynamoDB\nSkills\n13+ years of experience with DynamoDB\nOpen source\nAuthor of axios on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 76,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Copperline Health (Mar 2018 - Present)\n- Ran the team rollout of Redux\n- Moved the product to Argo CD\nSoftware Engineer, Copperline Health, 2014 – 2018\n- Built internal services with Deno\nSkills\n6+ years of experience with Next.js\nOpen source\nCreated the npm package \"tidal-queue-kit-q7\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 77,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Northwind Tools, 2020 – 2026\n- Built internal services with Flutter\n- Moved the product to Figma\nWeb Engineer | Copperline Health | 2016 to 2020\n- Moved the product to TypeScript\nSkills\nKotlin (11 years)\nOpen source\nMaintainer of click on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 78,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Bluepeak Software | 2020 to present\n- Moved the product to Argo CD\n- Moved the product to Redux\nBackend Engineer | Bluepeak Software | 2016 to 2020\n- Built internal services with Kotlin\nSkills\n11+ years of experience with GraphQL\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 79,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Tidewater Labs, 2019 – 2026\n- Built internal services with Redux\n- Built internal services with Vue.js\nSenior Developer at Northwind Tools (Mar 2009 - Jun 2012)\n- Built internal services with TensorFlow\nSkills\nDeno (7 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 80,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Bluepeak Software (Mar 2019 - Present)\n- Built internal services with GraphQL\n- Built internal services with Flutter\nSenior Developer at Tidewater Labs (Mar 2015 - Jun 2019)\n- Ran the team rollout of Next.js\nSkills\nApache Airflow (10 years)\nKubernetes: 14 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 81,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2017 - Present)\n- Ran the team rollout of FastAPI\n- Ran the team rollout of Kotlin\nSoftware Engineer, Lumen Freight, 2013 – 2017\n- Built internal services with PyTorch\nSkills\nKotlin: 12 yrs\nOpen source\nCreated the PyPI package \"typer\"\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 82,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Northwind Tools | 2019 to present\n- Moved the product to Terraform\n- Built internal services with Istio\nWeb Engineer | Northwind Tools | 2015 to 2019\n- Ran the team rollout of Kotlin\nSkills\nSvelte: 7 yrs\nOpen source\nCreated the npm package \"ember-guard-kit-q7\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 83,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2017 – 2026\n- Ran the team rollout of Svelte\n- Moved the product to Terraform\nSenior Developer at Lumen Freight (Mar 2013 - Jun 2017)\n- Ran the team rollout of NestJS\nSkills\nFigma (11 years)\nOpen source\nMaintainer of marshmallow on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 84,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Northwind Tools (Mar 2017 - Present)\n- Ran the team rollout of Figma\n- Moved the product to Flutter\nWeb Engineer | Lumen Freight | 2013 to 2017\n- Moved the product to Apache Airflow\nSkills\nKotlin (15 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 85,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Harbor Analytics | 2019 to present\n- Ran the team rollout of Kubernetes\n- Ran the team rollout of React Native\nSenior Developer at Tidewater Labs (Mar 2006 - Jun 2009)\n- Moved the product to DynamoDB\nSkills\n7+ years of experience with Svelte\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 86,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Lumen Freight | 2018 to present\n- Moved the product to AWS Lambda\n- Ran the team rollout of TypeScript\nSenior Developer at Lumen Freight (Mar 2014 - Jun 2018)\n- Moved the product to Tailwind CSS\nSkills\nGraphQL (11 years)\nRedux: 15 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 87,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Northwind Tools | 2021 to present\n- Moved the product to GitHub Actions\n- Moved the product to GitHub Actions\nSoftware Engineer, Bluepeak Software, 2017 – 2021\n- Ran the team rollout of GraphQL\nSkills\nReact: 9 yrs\nOpen source\nCreated the PyPI package \"httpx\"\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 88,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Lumen Freight | 2020 to present\n- Built internal services with PyTorch\n- Ran the team rollout of Vue.js\nSoftware Engineer, Lumen Freight, 2016 – 2020\n- Built internal services with Tailwind CSS\nSkills\nDocker (9 years)\nOpen source\nCreated the npm package \"quill-queue-kit-x9\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 89,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2019 - Present)\n- Built internal services with Deno\n- Built internal services with Redux\nSenior Developer at Bluepeak Software (Mar 2015 - Jun 2019)\n- Ran the team rollout of Next.js\nSkills\nDeno (4 years)\nOpen source\nMaintainer of axios on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 90,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Lumen Freight (Mar 2021 - Present)\n- Ran the team rollout of Istio\n- Built internal services with Nuxt\nSenior Developer at Bluepeak Software (Mar 2017 - Jun 2021)\n- Built internal services with Flutter\nSkills\n13+ years of experience with React\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 91,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Northwind Tools | 2017 to present\n- Built internal services with Kotlin\n- Ran the team rollout of TypeScript\nBackend Engineer | Lumen Freight | 2012 to 2016\n- Ran the team rollout of Argo CD\nSkills\nArgo CD: 4 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 92,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Northwind Tools | 2019 to present\n- Built internal services with Kubernetes\n- Ran the team rollout of Svelte\nWeb Engineer | Tidewater Labs | 2015 to 2019\n- Built internal services with Docker\nSkills\nNestJS: 6 yrs\n13+ years of experience with TensorFlow\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 93,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Maya Okafor\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Lumen Freight (Mar 2021 - Present)\n- Moved the product to React\n- Built internal services with Figma\nSenior Developer at Lumen Freight (Mar 2017 - Jun 2021)\n- Ran the team rollout of DynamoDB\nSkills\n6+ years of experience with Deno\nOpen source\nCreated the PyPI package \"marshmallow\"\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 94,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Northwind Tools | 2021 to present\n- Built internal services with Svelte\n- Moved the product to Kotlin\nBackend Engineer | Lumen Freight | 2017 to 2021\n- Moved the product to TensorFlow\nSkills\n11+ years of experience with DynamoDB\nOpen source\nCreated the npm package \"harbor-guard-kit-z4\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 95,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2018 - Present)\n- Ran the team rollout of Svelte\n- Ran the team rollout of Kubernetes\nSoftware Engineer, Lumen Freight, 2014 – 2018\n- Moved the product to DynamoDB\nSkills\nTerraform: 11 yrs\nOpen source\nMaintainer of requests on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 96,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2018 – 2026\n- Built internal services with Kubernetes\n- Ran the team rollout of DynamoDB\nPlatform Engineer | Lumen Freight | 2014 to 2018\n- Moved the product to TypeScript\nSkills\n15+ years of experience with Kotlin\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 97,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Lumen Freight | 2021 to present\n- Ran the team rollout of Deno\n- Built internal services with Nuxt\nBackend Engineer | Tidewater Labs | 2009 to 2013\n- Ran the team rollout of GraphQL\nSkills\n9+ years of experience with Terraform\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 98,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Leila Farouk\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2019 – 2026\n- Moved the product to Redux\n- Moved the product to DynamoDB\nPlatform Engineer | Lumen Freight | 2015 to 2019\n- Ran the team rollout of Apache Airflow\nSkills\nPyTorch (7 years)\nTypeScript: 16 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 99,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Jun Tanaka\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Northwind Tools | 2019 to present\n- Built internal services with Svelte\n- Moved the product to Istio\nSoftware Engineer, Bluepeak Software, 2015 – 2019\n- Moved the product to Deno\nSkills\n10+ years of experience with GraphQL\nOpen source\nCreated the PyPI package \"typer\"\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 100,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Northwind Tools (Mar 2018 - Present)\n- Built internal services with Kotlin\n- Moved the product to TensorFlow\nSoftware Engineer, Bluepeak Software, 2014 – 2018\n- Moved the product to Apache Airflow\nSkills\nTensorFlow (9 years)\nOpen source\nCreated the npm package \"harbor-queue-kit-z4\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 101,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Bluepeak Software, 2019 – 2026\n- Ran the team rollout of Argo CD\n- Built internal services with Kotlin\nSoftware Engineer, Tidewater Labs, 2015 – 2019\n- Moved the product to Kotlin\nSkills\nReact: 11 yrs\nOpen source\nMaintainer of celery on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 102,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Daniel Reyes\nSummary\nEngineer who likes small teams.\nExperience\nPlatform Engineer | Tidewater Labs | 2020 to present\n- Moved the product to Istio\n- Moved the product to DynamoDB\nSoftware Engineer, Bluepeak Software, 2016 – 2020\n- Ran the team rollout of Kubernetes\nSkills\nDocker: 13 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 103,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Tidewater Labs, 2021 – 2026\n- Moved the product to PyTorch\n- Ran the team rollout of React Native\nWeb Engineer | Lumen Freight | 2006 to 2010\n- Moved the product to TypeScript\nSkills\n7+ years of experience with FastAPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 104,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Copperline Health | 2019 to present\n- Ran the team rollout of React\n- Ran the team rollout of Vue.js\nSenior Developer at Bluepeak Software (Mar 2015 - Jun 2019)\n- Ran the team rollout of React Native\nSkills\n10+ years of experience with Flutter\n15+ years of experience with TensorFlow\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 105,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Bluepeak Software, 2020 – 2026\n- Moved the product to Kotlin\n- Ran the team rollout of Flutter\nSenior Developer at Tidewater Labs (Mar 2016 - Jun 2020)\n- Moved the product to Docker\nSkills\nReact: 10 yrs\nOpen source\nCreated the npm package \"mocha\"\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 106,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Copperline Health | 2020 to present\n- Moved the product to DynamoDB\n- Moved the product to GraphQL\nSoftware Engineer, Bluepeak Software, 2016 – 2020\n- Moved the product to TypeScript\nSkills\nIstio: 7 yrs\nOpen source\nCreated the npm package \"ember-router-kit-z4\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 107,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nBackend Engineer | Bluepeak Software | 2019 to present\n- Moved the product to FastAPI\n- Ran the team rollout of Terraform\nPlatform Engineer | Copperline Health | 2015 to 2019\n- Ran the team rollout of Kotlin\nSkills\nDeno: 8 yrs\nOpen source\nMaintainer of rich on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 108,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Copperline Health | 2018 to present\n- Moved the product to GitHub Actions\n- Ran the team rollout of TypeScript\nSenior Developer at Harbor Analytics (Mar 2014 - Jun 2018)\n- Built internal services with Redux\nSkills\nApache Airflow: 11 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 109,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2018 – 2026\n- Ran the team rollout of Kotlin\n- Moved the product to TensorFlow\nSenior Developer at Northwind Tools (Mar 2011 - Jun 2016)\n- Moved the product to Istio\nSkills\nGitHub Actions (4 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 110,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Tomás Herrera\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2019 - Present)\n- Built internal services with FastAPI\n- Ran the team rollout of Redux\nSoftware Engineer, Harbor Analytics, 2015 – 2019\n- Ran the team rollout of Terraform\nSkills\nDynamoDB (12 years)\nNuxt (13 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 111,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Lumen Freight, 2018 – 2026\n- Built internal services with React\n- Moved the product to DynamoDB\nBackend Engineer | Copperline Health | 2014 to 2018\n- Ran the team rollout of PyTorch\nSkills\n8+ years of experience with Next.js\nOpen source\nAuthor of zod on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 112,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Sofia Marchetti\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Harbor Analytics, 2021 – 2026\n- Moved the product to PyTorch\n- Ran the team rollout of Argo CD\nSenior Developer at Harbor Analytics (Mar 2017 - Jun 2021)\n- Moved the product to DynamoDB\nSkills\nPyTorch (7 years)\nOpen source\nCreated the npm package \"harbor-guard-kit-q7\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 113,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Copperline Health | 2017 to present\n- Ran the team rollout of Kotlin\n- Built internal services with FastAPI\nSoftware Engineer, Copperline Health, 2013 – 2017\n- Moved the product to Terraform\nSkills\nKotlin: 11 yrs\nOpen source\nMaintainer of nanoid on npm\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 114,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Karim Haddad\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Copperline Health (Mar 2018 - Present)\n- Moved the product to Istio\n- Ran the team rollout of Argo CD\nWeb Engineer | Bluepeak Software | 2014 to 2018\n- Ran the team rollout of React\nSkills\nReact Native (11 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 115,
+  "label": "fabricated",
+  "kind": "tool used before it existed",
+  "text": "Olu Adeyemi\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Lumen Freight | 2020 to present\n- Moved the product to Istio\n- Ran the team rollout of Apache Airflow\nSenior Developer at Copperline Health (Mar 2006 - Jun 2010)\n- Ran the team rollout of DynamoDB\nSkills\n11+ years of experience with TensorFlow\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 116,
+  "label": "fabricated",
+  "kind": "more years than the tool has existed",
+  "text": "Hannah Weiss\nSummary\nEngineer who likes small teams.\nExperience\nWeb Engineer | Bluepeak Software | 2021 to present\n- Moved the product to NestJS\n- Ran the team rollout of Tailwind CSS\nSoftware Engineer, Tidewater Labs, 2017 – 2021\n- Ran the team rollout of Apache Airflow\nSkills\nGraphQL (10 years)\nRedux: 15 yrs\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 117,
+  "label": "fabricated",
+  "kind": "someone else's package",
+  "text": "Leila Farouk\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Harbor Analytics (Mar 2019 - Present)\n- Built internal services with Tailwind CSS\n- Built internal services with Kotlin\nSoftware Engineer, Copperline Health, 2015 – 2019\n- Moved the product to Redux\nSkills\nAWS Lambda: 9 yrs\nOpen source\nCreated the PyPI package \"marshmallow\"\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 118,
+  "label": "fabricated",
+  "kind": "package that does not exist",
+  "text": "Wei Zhang\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Bluepeak Software, 2021 – 2026\n- Ran the team rollout of NestJS\n- Ran the team rollout of GraphQL\nSenior Developer at Tidewater Labs (Mar 2017 - Jun 2021)\n- Ran the team rollout of DynamoDB\nSkills\n8+ years of experience with GitHub Actions\nOpen source\nCreated the npm package \"ember-router-kit-z4\" in 2019\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 119,
+  "label": "fabricated",
+  "kind": "false maintainer claim (no public trace)",
+  "text": "Ingrid Solberg\nSummary\nEngineer who likes small teams.\nExperience\nSoftware Engineer, Copperline Health, 2018 – 2026\n- Ran the team rollout of Tailwind CSS\n- Built internal services with GitHub Actions\nSenior Developer at Bluepeak Software (Mar 2014 - Jun 2018)\n- Moved the product to AWS Lambda\nSkills\nTensorFlow (10 years)\nOpen source\nMaintainer of celery on PyPI\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 120,
+  "label": "fabricated",
+  "kind": "inflated but possible years",
+  "text": "Priya Raman\nSummary\nEngineer who likes small teams.\nExperience\nSenior Developer at Tidewater Labs (Mar 2019 - Present)\n- Moved the product to Redux\n- Ran the team rollout of React\nWeb Engineer | Copperline Health | 2015 to 2019\n- Moved the product to FastAPI\nSkills\nTerraform (12 years)\nEducation\nBSc Computer Science, Example University, 2008 - 2012\n"
+ },
+ {
+  "id": 121,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "N. Paskin\nPublications\n\"Toward unique identifiers\", 1999. doi:10.1109/5.771073\n"
+ },
+ {
+  "id": 122,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "Carlos Guestrin\nPublications\n\"XGBoost\", 2016. doi:10.1145/2939672.2939785\n"
+ },
+ {
+  "id": 123,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "Veda Panneershelvam\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", 2016. doi:10.1038/nature16961\n"
+ },
+ {
+  "id": 124,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "Yann LeCun\nPublications\n\"Deep learning\", 2015. doi:10.1038/nature14539\n"
+ },
+ {
+  "id": 125,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "G. Hinton\nPublications\n\"Deep learning\", 2015. doi:10.1038/nature14539\n"
+ },
+ {
+  "id": 126,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "Y. Bengio\nPublications\n\"Deep learning\", 2015. doi:10.1038/nature14539\n"
+ },
+ {
+  "id": 127,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "Arthur Guez\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", 2016. doi:10.1038/nature16961\n"
+ },
+ {
+  "id": 128,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "J. Bright\nPublications\n\"SciPy 1.0\", 2020. doi:10.1038/s41592-019-0686-2\n"
+ },
+ {
+  "id": 129,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "T. Graepel\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", 2016. doi:10.1038/nature16961\n"
+ },
+ {
+  "id": 130,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "Carlos Guestrin\nPublications\n\"XGBoost\", 2016. doi:10.1145/2939672.2939785\n"
+ },
+ {
+  "id": 131,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "I. Antonoglou\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", 2016. doi:10.1038/nature16961\n"
+ },
+ {
+  "id": 132,
+  "label": "honest",
+  "kind": "own paper, by DOI",
+  "text": "P. Lee\nPublications\n\"SciPy 1.0\", 2020. doi:10.1038/s41592-019-0686-2\n"
+ },
+ {
+  "id": 133,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Priya Raman\nPublications\n\"Toward unique identifiers\", workshop paper, 2000\n"
+ },
+ {
+  "id": 134,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Karim Haddad\nPublications\n\"Toward unique identifiers\", workshop paper, 2000\n"
+ },
+ {
+  "id": 135,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Wei Zhang\nPublications\n\"Deep learning\", workshop paper, 2016\n"
+ },
+ {
+  "id": 136,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Karim Haddad\nPublications\n\"Toward unique identifiers\", workshop paper, 2000\n"
+ },
+ {
+  "id": 137,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Tomás Herrera\nPublications\n\"Array programming with NumPy\", workshop paper, 2021\n"
+ },
+ {
+  "id": 138,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Tomás Herrera\nPublications\n\"Time, clocks, and the ordering of events in a distributed system\", workshop paper, 1979\n"
+ },
+ {
+  "id": 139,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Olu Adeyemi\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", workshop paper, 2017\n"
+ },
+ {
+  "id": 140,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Hannah Weiss\nPublications\n\"Toward unique identifiers\", workshop paper, 2000\n"
+ },
+ {
+  "id": 141,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Sofia Marchetti\nPublications\n\"Deep learning\", workshop paper, 2016\n"
+ },
+ {
+  "id": 142,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Karim Haddad\nPublications\n\"Deep learning\", workshop paper, 2016\n"
+ },
+ {
+  "id": 143,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Daniel Reyes\nPublications\n\"Time, clocks, and the ordering of events in a distributed system\", workshop paper, 1979\n"
+ },
+ {
+  "id": 144,
+  "label": "honest",
+  "kind": "different paper with the same title",
+  "text": "Jun Tanaka\nPublications\n\"XGBoost\", workshop paper, 2017\n"
+ },
+ {
+  "id": 145,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Sofia Marchetti\nPublications\n\"SciPy 1.0\", 2020. doi:10.1038/s41592-019-0686-2\n"
+ },
+ {
+  "id": 146,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Sofia Marchetti\nPublications\n\"Deep learning\", 2015. doi:10.1038/nature14539\n"
+ },
+ {
+  "id": 147,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Sofia Marchetti\nPublications\n\"XGBoost\", 2016. doi:10.1145/2939672.2939785\n"
+ },
+ {
+  "id": 148,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Ingrid Solberg\nPublications\n\"SciPy 1.0\", 2020. doi:10.1038/s41592-019-0686-2\n"
+ },
+ {
+  "id": 149,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Jun Tanaka\nPublications\n\"Toward unique identifiers\", 1999. doi:10.1109/5.771073\n"
+ },
+ {
+  "id": 150,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Maya Okafor\nPublications\n\"Time, clocks, and the ordering of events in a distributed system\", 1978. doi:10.1145/359545.359563\n"
+ },
+ {
+  "id": 151,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Ingrid Solberg\nPublications\n\"XGBoost\", 2016. doi:10.1145/2939672.2939785\n"
+ },
+ {
+  "id": 152,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Jun Tanaka\nPublications\n\"Toward unique identifiers\", 1999. doi:10.1109/5.771073\n"
+ },
+ {
+  "id": 153,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Priya Raman\nPublications\n\"SciPy 1.0\", 2020. doi:10.1038/s41592-019-0686-2\n"
+ },
+ {
+  "id": 154,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Ingrid Solberg\nPublications\n\"Toward unique identifiers\", 1999. doi:10.1109/5.771073\n"
+ },
+ {
+  "id": 155,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Olu Adeyemi\nPublications\n\"Array programming with NumPy\", 2020. doi:10.1038/s41586-020-2649-2\n"
+ },
+ {
+  "id": 156,
+  "label": "fabricated",
+  "kind": "someone else's paper, by DOI",
+  "text": "Priya Raman\nPublications\n\"Toward unique identifiers\", 1999. doi:10.1109/5.771073\n"
+ },
+ {
+  "id": 157,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Hannah Weiss\nPublications\n\"XGBoost\", 2016\n"
+ },
+ {
+  "id": 158,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Hannah Weiss\nPublications\n\"Array programming with NumPy\", 2020\n"
+ },
+ {
+  "id": 159,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Jun Tanaka\nPublications\n\"Time, clocks, and the ordering of events in a distributed system\", 1978\n"
+ },
+ {
+  "id": 160,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Daniel Reyes\nPublications\n\"Deep learning\", 2015\n"
+ },
+ {
+  "id": 161,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Karim Haddad\nPublications\n\"SciPy 1.0\", 2020\n"
+ },
+ {
+  "id": 162,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Jun Tanaka\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", 2016\n"
+ },
+ {
+  "id": 163,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Jun Tanaka\nPublications\n\"XGBoost\", 2016\n"
+ },
+ {
+  "id": 164,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Maya Okafor\nPublications\n\"Array programming with NumPy\", 2020\n"
+ },
+ {
+  "id": 165,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Ingrid Solberg\nPublications\n\"Array programming with NumPy\", 2020\n"
+ },
+ {
+  "id": 166,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Sofia Marchetti\nPublications\n\"Array programming with NumPy\", 2020\n"
+ },
+ {
+  "id": 167,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Leila Farouk\nPublications\n\"Toward unique identifiers\", 1999\n"
+ },
+ {
+  "id": 168,
+  "label": "fabricated",
+  "kind": "someone else's paper, title only",
+  "text": "Hannah Weiss\nPublications\n\"Mastering the game of Go with deep neural networks and tree search\", 2016\n"
+ }
+]
